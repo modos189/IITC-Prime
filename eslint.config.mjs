@@ -33,6 +33,7 @@ const typedLayers = [
   'app/utils/manager/types.ts',
   'app/utils/manager/worker-polyfills.ts',
   'app/store/**',
+  'app/utils/bridge/**',
 ];
 
 export default defineConfig(
