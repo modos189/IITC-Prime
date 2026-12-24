@@ -32,6 +32,7 @@ const typedLayers = [
   'app/utils/manager/plugin-scripts.ts',
   'app/utils/manager/types.ts',
   'app/utils/manager/worker-polyfills.ts',
+  'app/store/**',
 ];
 
 export default defineConfig(
