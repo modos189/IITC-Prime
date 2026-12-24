@@ -8,7 +8,24 @@ import globals from 'globals';
 import tseslint from 'typescript-eslint';
 
 // Layers with complete types; keep in step with tsconfig.logic.json
-const typedLayers = ['app/utils/platform/**', 'app/utils/url-config.ts'];
+const typedLayers = [
+  'app/utils/platform/**',
+  'app/utils/url-config.ts',
+  'app/utils/webview/**',
+  'app/utils/backup.ts',
+  'app/utils/clipboard.ts',
+  'app/utils/data-uri.ts',
+  'app/utils/dialogs.ts',
+  'app/utils/file-manager.ts',
+  'app/utils/icon-cache.ts',
+  'app/utils/iitc-prime-resources.ts',
+  'app/utils/layout-service.ts',
+  'app/utils/pane-icon-compat.ts',
+  'app/utils/share.ts',
+  'app/utils/storage-migration.ts',
+  'app/utils/storage.ts',
+  'app/utils/tile-proxy.ts',
+];
 
 export default defineConfig(
   globalIgnores([
