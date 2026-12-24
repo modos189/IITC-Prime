@@ -7,33 +7,14 @@ import { defineConfig, globalIgnores } from 'eslint/config';
 import globals from 'globals';
 import tseslint from 'typescript-eslint';
 
-// Layers with complete types; keep in step with tsconfig.logic.json
+// Layers with complete types; keep in step with tsconfig.logic.json, which leaves out app.ts
+// because it imports the components
 const typedLayers = [
-  'app/utils/platform/**',
-  'app/utils/url-config.ts',
-  'app/utils/webview/**',
-  'app/utils/backup.ts',
-  'app/utils/clipboard.ts',
-  'app/utils/data-uri.ts',
-  'app/utils/dialogs.ts',
-  'app/utils/file-manager.ts',
-  'app/utils/icon-cache.ts',
-  'app/utils/iitc-prime-resources.ts',
-  'app/utils/layout-service.ts',
-  'app/utils/pane-icon-compat.ts',
-  'app/utils/share.ts',
-  'app/utils/storage-migration.ts',
-  'app/utils/storage.ts',
-  'app/utils/tile-proxy.ts',
-  'app/utils/manager/error-text.ts',
-  'app/utils/manager/manager-service.ts',
-  'app/utils/manager/manager-worker.ts',
-  'app/utils/manager/plugin-injection.ts',
-  'app/utils/manager/plugin-scripts.ts',
-  'app/utils/manager/types.ts',
-  'app/utils/manager/worker-polyfills.ts',
   'app/store/**',
-  'app/utils/bridge/**',
+  'app/utils/**',
+  'app/app.ts',
+  'app/app-trace.ts',
+  'app/sentry.ts',
 ];
 
 export default defineConfig(
