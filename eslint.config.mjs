@@ -25,6 +25,13 @@ const typedLayers = [
   'app/utils/storage-migration.ts',
   'app/utils/storage.ts',
   'app/utils/tile-proxy.ts',
+  'app/utils/manager/error-text.ts',
+  'app/utils/manager/manager-service.ts',
+  'app/utils/manager/manager-worker.ts',
+  'app/utils/manager/plugin-injection.ts',
+  'app/utils/manager/plugin-scripts.ts',
+  'app/utils/manager/types.ts',
+  'app/utils/manager/worker-polyfills.ts',
 ];
 
 export default defineConfig(
